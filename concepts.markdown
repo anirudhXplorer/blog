@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Concepts
+permalink: /concepts/
 ---
 <ul>
   {% for concept in site.concepts %}
